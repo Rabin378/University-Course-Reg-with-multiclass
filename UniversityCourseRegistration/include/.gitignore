@@ -1,0 +1,13 @@
+# Compiled programs (rebuilt with `make`)
+*.exe
+*.o
+*.out
+UniversityCourseRegistration/app
+
+# Editor and IDE settings
+.vscode/
+.idea/
+
+# macOS / OS files
+.DS_Store
+__MACOSX/
